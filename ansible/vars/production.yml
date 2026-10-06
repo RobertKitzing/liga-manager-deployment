@@ -37,7 +37,7 @@ error_pages:
 versions:
   api: "1.31.4-roadrunner"
   imgproxy: "latest"
-  mariadb: "11.8"
+  mariadb: "12.3"
   nginx: "1-alpine"
   redis: "8-alpine"
   ui: "5.10.0"
